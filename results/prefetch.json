@@ -1,0 +1,221 @@
+{
+ "total_s": 68.98079433299995,
+ "results": [
+  {
+   "repo": "HuggingFaceTB/SmolLM2-135M",
+   "ok": true,
+   "s": 1.2,
+   "err": ""
+  },
+  {
+   "repo": "HuggingFaceTB/SmolLM2-135M-Instruct",
+   "ok": true,
+   "s": 18.1,
+   "err": ""
+  },
+  {
+   "repo": "distilgpt2",
+   "ok": false,
+   "s": 3.5,
+   "err": "HfHubHTTPError: Client error '404 Not Found' for url 'https://huggingface.co/api/models/distilgpt2/xet-read-token/2290a62682d06624634c1f46a6ad5be0f47f38aa' (Request ID: Root=1-6b28ad79-0ffca0e056e529ae60dfab7c;d09556"
+  },
+  {
+   "repo": "Qwen/Qwen2-0.5B",
+   "ok": true,
+   "s": 21.9,
+   "err": ""
+  },
+  {
+   "repo": "HuggingFaceTB/SmolLM-135M",
+   "ok": true,
+   "s": 21.9,
+   "err": ""
+  },
+  {
+   "repo": "HuggingFaceTB/SmolLM2-360M",
+   "ok": true,
+   "s": 21.9,
+   "err": ""
+  },
+  {
+   "repo": "Qwen/Qwen3-0.6B",
+   "ok": true,
+   "s": 21.9,
+   "err": ""
+  },
+  {
+   "repo": "Qwen/Qwen2.5-0.5B",
+   "ok": true,
+   "s": 21.9,
+   "err": ""
+  },
+  {
+   "repo": "openai-community/gpt2",
+   "ok": true,
+   "s": 20.7,
+   "err": ""
+  },
+  {
+   "repo": "Qwen/Qwen3-0.6B-Base",
+   "ok": true,
+   "s": 21.9,
+   "err": ""
+  },
+  {
+   "repo": "EleutherAI/pythia-14m",
+   "ok": true,
+   "s": 3.3,
+   "err": ""
+  },
+  {
+   "repo": "EleutherAI/pythia-31m",
+   "ok": true,
+   "s": 3.8,
+   "err": ""
+  },
+  {
+   "repo": "microsoft/DialoGPT-small",
+   "ok": true,
+   "s": 11.2,
+   "err": ""
+  },
+  {
+   "repo": "EleutherAI/pythia-70m",
+   "ok": true,
+   "s": 18.4,
+   "err": ""
+  },
+  {
+   "repo": "EleutherAI/pythia-160m",
+   "ok": true,
+   "s": 18.4,
+   "err": ""
+  },
+  {
+   "repo": "facebook/opt-125m",
+   "ok": true,
+   "s": 18.4,
+   "err": ""
+  },
+  {
+   "repo": "EleutherAI/pythia-410m",
+   "ok": true,
+   "s": 18.4,
+   "err": ""
+  },
+  {
+   "repo": "microsoft/DialoGPT-medium",
+   "ok": true,
+   "s": 18.4,
+   "err": ""
+  },
+  {
+   "repo": "bigscience/bloom-560m",
+   "ok": true,
+   "s": 14.6,
+   "err": ""
+  },
+  {
+   "repo": "facebook/opt-350m",
+   "ok": true,
+   "s": 15.1,
+   "err": ""
+  },
+  {
+   "repo": "EleutherAI/gpt-neo-125M",
+   "ok": true,
+   "s": 7.7,
+   "err": ""
+  },
+  {
+   "repo": "hf-internal-testing/tiny-random-LlamaForCausalLM",
+   "ok": true,
+   "s": 2.6,
+   "err": ""
+  },
+  {
+   "repo": "roneneldan/TinyStories-1M",
+   "ok": true,
+   "s": 3.0,
+   "err": ""
+  },
+  {
+   "repo": "roneneldan/TinyStories-33M",
+   "ok": true,
+   "s": 13.0,
+   "err": ""
+  },
+  {
+   "repo": "ai-forever/rugpt3small_based_on_gpt2",
+   "ok": true,
+   "s": 10.4,
+   "err": ""
+  },
+  {
+   "repo": "roneneldan/TinyStories-3M",
+   "ok": true,
+   "s": 13.1,
+   "err": ""
+  },
+  {
+   "repo": "roneneldan/TinyStories-28M",
+   "ok": true,
+   "s": 13.1,
+   "err": ""
+  },
+  {
+   "repo": "roneneldan/TinyStories-8M",
+   "ok": true,
+   "s": 13.1,
+   "err": ""
+  },
+  {
+   "repo": "ibm-granite/granite-4.0-h-350m-base",
+   "ok": true,
+   "s": 10.1,
+   "err": ""
+  },
+  {
+   "repo": "Salesforce/codegen-350M-mono",
+   "ok": true,
+   "s": 13.0,
+   "err": ""
+  },
+  {
+   "repo": "bigcode/tiny_starcoder_py",
+   "ok": true,
+   "s": 13.0,
+   "err": ""
+  },
+  {
+   "repo": "chartreuse-verte/orb-human-typeahead-350m-v1.2",
+   "ok": true,
+   "s": 15.6,
+   "err": ""
+  },
+  {
+   "repo": "LiquidAI/LFM2-350M",
+   "ok": true,
+   "s": 15.6,
+   "err": ""
+  },
+  {
+   "repo": "NagaYu/halfword-100m",
+   "ok": true,
+   "s": 15.6,
+   "err": ""
+  },
+  {
+   "repo": "LiquidAI/LFM2-700M",
+   "ok": true,
+   "s": 15.6,
+   "err": ""
+  },
+  {
+   "repo": "fla-hub/rwkv7-0.4B-world",
+   "ok": true,
+   "s": 15.6,
+   "err": ""
+  }
+ ]
+}

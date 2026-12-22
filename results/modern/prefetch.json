@@ -1,0 +1,90 @@
+{
+ "total_s": 39.54381890900004,
+ "hf_token_present": false,
+ "results": [
+  {
+   "repo": "google/gemma-3-270m",
+   "ok": false,
+   "s": 11.4,
+   "err": "GatedRepoError: 401 Client Error. (Request ID: Root=1-6b28d167-60663a7a7f0a0d7a631f42e2;6a29021b-a30a-43de-8d03-623a596ccc8d)\n\nCannot access gated repo for url https://huggingface.co/google/gemma-3-270m/resolve/9b0cf",
+   "gated_expected": true
+  },
+  {
+   "repo": "facebook/MobileLLM-R1-360M-base",
+   "ok": false,
+   "s": 11.5,
+   "err": "GatedRepoError: 401 Client Error. (Request ID: Root=1-6b28d167-6422017c3e18af2a01dcc257;6deb60e3-e2b7-41f1-b0e9-555e3ebcbdd8)\n\nCannot access gated repo for url https://huggingface.co/facebook/MobileLLM-R1-360M-base/r",
+   "gated_expected": true
+  },
+  {
+   "repo": "facebook/MobileLLM-R1-140M-base",
+   "ok": false,
+   "s": 1.0,
+   "err": "GatedRepoError: 401 Client Error. (Request ID: Root=1-6b28d168-402c84a57198b0232310ac47;5300e1b4-1164-48aa-8487-2d55e4ce56f6)\n\nCannot access gated repo for url https://huggingface.co/facebook/MobileLLM-R1-140M-base/r",
+   "gated_expected": true
+  },
+  {
+   "repo": "ibm-granite/granite-4.0-350m-base",
+   "ok": true,
+   "s": 27.1,
+   "err": "",
+   "gated_expected": false
+  },
+  {
+   "repo": "LiquidAI/LFM2.5-350M-Base",
+   "ok": true,
+   "s": 19.2,
+   "err": "",
+   "gated_expected": false
+  },
+  {
+   "repo": "HuggingFaceTB/SmolLM2-360M",
+   "ok": true,
+   "s": 31.6,
+   "err": "",
+   "gated_expected": false
+  },
+  {
+   "repo": "Qwen/Qwen3-0.6B-Base",
+   "ok": true,
+   "s": 31.6,
+   "err": "",
+   "gated_expected": false
+  },
+  {
+   "repo": "Qwen/Qwen2.5-0.5B",
+   "ok": true,
+   "s": 31.6,
+   "err": "",
+   "gated_expected": false
+  },
+  {
+   "repo": "LiquidAI/LFM2.5-230M-Base",
+   "ok": true,
+   "s": 4.5,
+   "err": "",
+   "gated_expected": false
+  },
+  {
+   "repo": "Qwen/Qwen3.5-0.8B-Base",
+   "ok": true,
+   "s": 20.1,
+   "err": "",
+   "gated_expected": false
+  },
+  {
+   "repo": "ibm-granite/granite-4.0-h-350m-base",
+   "ok": true,
+   "s": 7.9,
+   "err": "",
+   "gated_expected": false
+  },
+  {
+   "repo": "tiiuae/Falcon-H1-0.5B-Base",
+   "ok": true,
+   "s": 7.9,
+   "err": "",
+   "gated_expected": false
+  }
+ ]
+}

@@ -1,0 +1,826 @@
+{
+ "summary": {
+  "n_ok": 9,
+  "n_fail": 3,
+  "bench_elapsed_s": 671.1707724020002,
+  "sum_wall_s": 547.2259774139998,
+  "sum_gpu_s": 534.765889837252,
+  "sum_gpu_beam_s": 94.52371116446145,
+  "sum_python_overhead_s": 12.460087576747778,
+  "sum_load_s": 41.59208803599995,
+  "script_elapsed_s": 671.181364645,
+  "prefetch_times": {}
+ },
+ "rows": [
+  {
+   "model": "ibm-granite/granite-4.0-h-350m-base",
+   "params_m": 340.3,
+   "top1_k0": 0.2345,
+   "top1_k1": 0.5147,
+   "top1_k2": 0.684,
+   "top1_k3": 0.8404,
+   "top3_k2": 0.8502,
+   "ungated_saved": 199.8,
+   "ungated_wrong": 67.0,
+   "gate65_tau": 0.5,
+   "gate65_saved": 183.5,
+   "gate65_wrong": 22.2,
+   "gate65_precision": 0.662,
+   "gate75_tau": 0.63,
+   "gate75_saved": 169.2,
+   "gate75_wrong": 13.5,
+   "gate75_precision": 0.755,
+   "flicker_ungated": 113.0,
+   "flicker_gated": 67.2,
+   "flicker_gated_sticky": 67.2,
+   "gate_curve": [
+    {
+     "tau": 0.55,
+     "saved": 178.5,
+     "wrong": 19.7,
+     "precision": 0.686,
+     "shown": 62.7
+    },
+    {
+     "tau": 0.6,
+     "saved": 171.8,
+     "wrong": 16.5,
+     "precision": 0.718,
+     "shown": 58.5
+    },
+    {
+     "tau": 0.65,
+     "saved": 167.2,
+     "wrong": 12.8,
+     "precision": 0.764,
+     "shown": 54.3
+    },
+    {
+     "tau": 0.7,
+     "saved": 158.7,
+     "wrong": 9.8,
+     "precision": 0.802,
+     "shown": 49.7
+    },
+    {
+     "tau": 0.75,
+     "saved": 153.5,
+     "wrong": 6.7,
+     "precision": 0.855,
+     "shown": 45.8
+    },
+    {
+     "tau": 0.8,
+     "saved": 143.7,
+     "wrong": 4.7,
+     "precision": 0.888,
+     "shown": 41.8
+    },
+    {
+     "tau": 0.85,
+     "saved": 135.2,
+     "wrong": 3.2,
+     "precision": 0.918,
+     "shown": 38.5
+    }
+   ],
+   "timing": {
+    "model": "ibm-granite/granite-4.0-h-350m-base",
+    "load_s": 4.820434570000089,
+    "params": 340332224,
+    "wall_s": 113.01283491100003,
+    "gpu_prefill_s": 16.01326360321045,
+    "gpu_decode_s": 76.5199642829895,
+    "gpu_beam_s": 18.852233357204124,
+    "gpu_total_s": 111.38546124340408,
+    "python_overhead_s": 1.627373667595947,
+    "chunks": 140,
+    "chunk_targets": 5,
+    "queries": 2559,
+    "peak_vram_gb": 8.119258112,
+    "total_s": 158.6818456670003,
+    "ok": true
+   }
+  },
+  {
+   "model": "HuggingFaceTB/SmolLM2-360M",
+   "params_m": 361.8,
+   "top1_k0": 0.2248,
+   "top1_k1": 0.5016,
+   "top1_k2": 0.6743,
+   "top1_k3": 0.8111,
+   "top3_k2": 0.8469,
+   "ungated_saved": 194.8,
+   "ungated_wrong": 67.5,
+   "gate65_tau": 0.5,
+   "gate65_saved": 177.8,
+   "gate65_wrong": 22.8,
+   "gate65_precision": 0.651,
+   "gate75_tau": 0.6,
+   "gate75_saved": 168.8,
+   "gate75_wrong": 13.3,
+   "gate75_precision": 0.755,
+   "flicker_ungated": 112.2,
+   "flicker_gated": 67.3,
+   "flicker_gated_sticky": 67.3,
+   "gate_curve": [
+    {
+     "tau": 0.55,
+     "saved": 174.7,
+     "wrong": 17.7,
+     "precision": 0.704,
+     "shown": 59.7
+    },
+    {
+     "tau": 0.6,
+     "saved": 168.8,
+     "wrong": 13.3,
+     "precision": 0.755,
+     "shown": 54.5
+    },
+    {
+     "tau": 0.65,
+     "saved": 161.8,
+     "wrong": 10.8,
+     "precision": 0.787,
+     "shown": 50.8
+    },
+    {
+     "tau": 0.7,
+     "saved": 155.3,
+     "wrong": 8.2,
+     "precision": 0.827,
+     "shown": 47.2
+    },
+    {
+     "tau": 0.75,
+     "saved": 145.7,
+     "wrong": 6.2,
+     "precision": 0.857,
+     "shown": 43.0
+    },
+    {
+     "tau": 0.8,
+     "saved": 134.7,
+     "wrong": 5.2,
+     "precision": 0.872,
+     "shown": 40.5
+    },
+    {
+     "tau": 0.85,
+     "saved": 122.3,
+     "wrong": 2.5,
+     "precision": 0.929,
+     "shown": 35.3
+    }
+   ],
+   "timing": {
+    "model": "HuggingFaceTB/SmolLM2-360M",
+    "load_s": 3.393727979000232,
+    "params": 361821120,
+    "wall_s": 13.57450913599996,
+    "gpu_prefill_s": 0.889725887298584,
+    "gpu_decode_s": 7.364782012939453,
+    "gpu_beam_s": 4.318610662048682,
+    "gpu_total_s": 12.57311856228672,
+    "python_overhead_s": 1.0013905737132411,
+    "chunks": 16,
+    "chunk_targets": 39,
+    "queries": 2559,
+    "peak_vram_gb": 8.112062976,
+    "total_s": 17.48112472699995,
+    "ok": true
+   }
+  },
+  {
+   "model": "Qwen/Qwen3-0.6B-Base",
+   "params_m": 596.0,
+   "top1_k0": 0.2378,
+   "top1_k1": 0.5179,
+   "top1_k2": 0.658,
+   "top1_k3": 0.8143,
+   "top3_k2": 0.8404,
+   "ungated_saved": 195.3,
+   "ungated_wrong": 70.7,
+   "gate65_tau": 0.49,
+   "gate65_saved": 177.7,
+   "gate65_wrong": 22.3,
+   "gate65_precision": 0.654,
+   "gate75_tau": 0.61,
+   "gate75_saved": 163.8,
+   "gate75_wrong": 13.2,
+   "gate75_precision": 0.752,
+   "flicker_ungated": 115.8,
+   "flicker_gated": 66.2,
+   "flicker_gated_sticky": 66.2,
+   "gate_curve": [
+    {
+     "tau": 0.55,
+     "saved": 170.2,
+     "wrong": 18.7,
+     "precision": 0.688,
+     "shown": 59.8
+    },
+    {
+     "tau": 0.6,
+     "saved": 164.7,
+     "wrong": 14.3,
+     "precision": 0.737,
+     "shown": 54.5
+    },
+    {
+     "tau": 0.65,
+     "saved": 158.3,
+     "wrong": 11.0,
+     "precision": 0.781,
+     "shown": 50.3
+    },
+    {
+     "tau": 0.7,
+     "saved": 151.0,
+     "wrong": 9.2,
+     "precision": 0.807,
+     "shown": 47.5
+    },
+    {
+     "tau": 0.75,
+     "saved": 142.7,
+     "wrong": 7.3,
+     "precision": 0.834,
+     "shown": 44.2
+    },
+    {
+     "tau": 0.8,
+     "saved": 134.5,
+     "wrong": 6.0,
+     "precision": 0.854,
+     "shown": 41.2
+    },
+    {
+     "tau": 0.85,
+     "saved": 123.2,
+     "wrong": 4.8,
+     "precision": 0.869,
+     "shown": 37.0
+    }
+   ],
+   "timing": {
+    "model": "Qwen/Qwen3-0.6B-Base",
+    "load_s": 5.656349922999652,
+    "params": 596049920,
+    "wall_s": 32.05142821000027,
+    "gpu_prefill_s": 2.6063380126953124,
+    "gpu_decode_s": 17.414641792297363,
+    "gpu_beam_s": 10.498494913367555,
+    "gpu_total_s": 30.519474718360232,
+    "python_overhead_s": 1.531953491640035,
+    "chunks": 47,
+    "chunk_targets": 13,
+    "queries": 2559,
+    "peak_vram_gb": 8.246532096,
+    "total_s": 38.213627390000056,
+    "ok": true
+   }
+  },
+  {
+   "model": "Qwen/Qwen2.5-0.5B",
+   "params_m": 494.0,
+   "top1_k0": 0.2117,
+   "top1_k1": 0.4951,
+   "top1_k2": 0.6678,
+   "top1_k3": 0.8306,
+   "top3_k2": 0.8502,
+   "ungated_saved": 194.2,
+   "ungated_wrong": 69.0,
+   "gate65_tau": 0.49,
+   "gate65_saved": 177.5,
+   "gate65_wrong": 22.7,
+   "gate65_precision": 0.654,
+   "gate75_tau": 0.65,
+   "gate75_saved": 160.2,
+   "gate75_wrong": 12.8,
+   "gate75_precision": 0.752,
+   "flicker_ungated": 111.8,
+   "flicker_gated": 67.0,
+   "flicker_gated_sticky": 67.0,
+   "gate_curve": [
+    {
+     "tau": 0.55,
+     "saved": 170.3,
+     "wrong": 17.5,
+     "precision": 0.703,
+     "shown": 59.0
+    },
+    {
+     "tau": 0.6,
+     "saved": 165.0,
+     "wrong": 15.7,
+     "precision": 0.719,
+     "shown": 55.8
+    },
+    {
+     "tau": 0.65,
+     "saved": 160.2,
+     "wrong": 12.8,
+     "precision": 0.752,
+     "shown": 51.7
+    },
+    {
+     "tau": 0.7,
+     "saved": 153.7,
+     "wrong": 9.5,
+     "precision": 0.797,
+     "shown": 46.8
+    },
+    {
+     "tau": 0.75,
+     "saved": 142.0,
+     "wrong": 8.2,
+     "precision": 0.813,
+     "shown": 43.7
+    },
+    {
+     "tau": 0.8,
+     "saved": 132.5,
+     "wrong": 5.3,
+     "precision": 0.864,
+     "shown": 39.2
+    },
+    {
+     "tau": 0.85,
+     "saved": 123.8,
+     "wrong": 3.0,
+     "precision": 0.916,
+     "shown": 35.7
+    }
+   ],
+   "timing": {
+    "model": "Qwen/Qwen2.5-0.5B",
+    "load_s": 5.582054099000288,
+    "params": 494032768,
+    "wall_s": 12.535385480999594,
+    "gpu_prefill_s": 0.9540586814880371,
+    "gpu_decode_s": 4.328717269897461,
+    "gpu_beam_s": 5.860009892590344,
+    "gpu_total_s": 11.142785843975842,
+    "python_overhead_s": 1.3925996370237517,
+    "chunks": 13,
+    "chunk_targets": 47,
+    "queries": 2559,
+    "peak_vram_gb": 8.5980672,
+    "total_s": 18.588347562999843,
+    "ok": true
+   }
+  },
+  {
+   "model": "tiiuae/Falcon-H1-0.5B-Base",
+   "params_m": 521.4,
+   "top1_k0": 0.2345,
+   "top1_k1": 0.5049,
+   "top1_k2": 0.6547,
+   "top1_k3": 0.8176,
+   "top3_k2": 0.8371,
+   "ungated_saved": 195.3,
+   "ungated_wrong": 70.8,
+   "gate65_tau": 0.5,
+   "gate65_saved": 175.5,
+   "gate65_wrong": 22.2,
+   "gate65_precision": 0.655,
+   "gate75_tau": 0.59,
+   "gate75_saved": 165.7,
+   "gate75_wrong": 13.3,
+   "gate75_precision": 0.752,
+   "flicker_ungated": 114.7,
+   "flicker_gated": 67.0,
+   "flicker_gated_sticky": 67.0,
+   "gate_curve": [
+    {
+     "tau": 0.55,
+     "saved": 169.7,
+     "wrong": 17.5,
+     "precision": 0.702,
+     "shown": 58.7
+    },
+    {
+     "tau": 0.6,
+     "saved": 164.7,
+     "wrong": 12.7,
+     "precision": 0.76,
+     "shown": 52.8
+    },
+    {
+     "tau": 0.65,
+     "saved": 156.8,
+     "wrong": 10.2,
+     "precision": 0.791,
+     "shown": 48.7
+    },
+    {
+     "tau": 0.7,
+     "saved": 152.3,
+     "wrong": 8.8,
+     "precision": 0.811,
+     "shown": 46.8
+    },
+    {
+     "tau": 0.75,
+     "saved": 144.8,
+     "wrong": 4.8,
+     "precision": 0.884,
+     "shown": 41.7
+    },
+    {
+     "tau": 0.8,
+     "saved": 134.5,
+     "wrong": 3.8,
+     "precision": 0.902,
+     "shown": 39.0
+    },
+    {
+     "tau": 0.85,
+     "saved": 123.5,
+     "wrong": 2.3,
+     "precision": 0.934,
+     "shown": 35.5
+    }
+   ],
+   "timing": {
+    "model": "tiiuae/Falcon-H1-0.5B-Base",
+    "load_s": 3.644124013000237,
+    "params": 521411104,
+    "wall_s": 155.59175452299996,
+    "gpu_prefill_s": 29.440402938842773,
+    "gpu_decode_s": 102.37793853759766,
+    "gpu_beam_s": 22.43826117084734,
+    "gpu_total_s": 154.25660264728776,
+    "python_overhead_s": 1.3351518757121994,
+    "chunks": 171,
+    "chunk_targets": 4,
+    "queries": 2559,
+    "peak_vram_gb": 8.560690688,
+    "total_s": 189.7497853750001,
+    "ok": true
+   }
+  },
+  {
+   "model": "Qwen/Qwen3.5-0.8B-Base",
+   "params_m": 853.0,
+   "top1_k0": 0.202,
+   "top1_k1": 0.4886,
+   "top1_k2": 0.6417,
+   "top1_k3": 0.798,
+   "top3_k2": 0.8436,
+   "ungated_saved": 188.5,
+   "ungated_wrong": 71.2,
+   "gate65_tau": 0.52,
+   "gate65_saved": 166.2,
+   "gate65_wrong": 21.8,
+   "gate65_precision": 0.652,
+   "gate75_tau": 0.64,
+   "gate75_saved": 151.0,
+   "gate75_wrong": 12.7,
+   "gate75_precision": 0.752,
+   "flicker_ungated": 111.0,
+   "flicker_gated": 64.5,
+   "flicker_gated_sticky": 64.3,
+   "gate_curve": [
+    {
+     "tau": 0.55,
+     "saved": 162.0,
+     "wrong": 19.0,
+     "precision": 0.679,
+     "shown": 59.2
+    },
+    {
+     "tau": 0.6,
+     "saved": 155.3,
+     "wrong": 14.7,
+     "precision": 0.725,
+     "shown": 53.3
+    },
+    {
+     "tau": 0.65,
+     "saved": 148.8,
+     "wrong": 11.3,
+     "precision": 0.77,
+     "shown": 49.3
+    },
+    {
+     "tau": 0.7,
+     "saved": 144.2,
+     "wrong": 8.7,
+     "precision": 0.811,
+     "shown": 45.8
+    },
+    {
+     "tau": 0.75,
+     "saved": 136.8,
+     "wrong": 5.5,
+     "precision": 0.867,
+     "shown": 41.3
+    },
+    {
+     "tau": 0.8,
+     "saved": 129.7,
+     "wrong": 4.5,
+     "precision": 0.884,
+     "shown": 38.7
+    },
+    {
+     "tau": 0.85,
+     "saved": 121.3,
+     "wrong": 3.0,
+     "precision": 0.915,
+     "shown": 35.2
+    }
+   ],
+   "timing": {
+    "model": "Qwen/Qwen3.5-0.8B-Base",
+    "load_s": 6.703999245999967,
+    "params": 852985920,
+    "wall_s": 184.89944733899983,
+    "gpu_prefill_s": 11.855846282958984,
+    "gpu_decode_s": 149.31890928649904,
+    "gpu_beam_s": 21.486815694049,
+    "gpu_total_s": 182.66157126350703,
+    "python_overhead_s": 2.2378760754928066,
+    "chunks": 143,
+    "chunk_targets": 5,
+    "queries": 2559,
+    "peak_vram_gb": 9.700212736,
+    "total_s": 192.17887341200003,
+    "ok": true
+   }
+  },
+  {
+   "model": "LiquidAI/LFM2.5-230M-Base",
+   "params_m": 229.7,
+   "top1_k0": 0.1759,
+   "top1_k1": 0.4039,
+   "top1_k2": 0.5961,
+   "top1_k3": 0.7492,
+   "top3_k2": 0.7557,
+   "ungated_saved": 175.7,
+   "ungated_wrong": 86.5,
+   "gate65_tau": 0.56,
+   "gate65_saved": 151.2,
+   "gate65_wrong": 20.0,
+   "gate65_precision": 0.656,
+   "gate75_tau": 0.65,
+   "gate75_saved": 137.2,
+   "gate75_wrong": 11.3,
+   "gate75_precision": 0.76,
+   "flicker_ungated": 126.8,
+   "flicker_gated": 60.8,
+   "flicker_gated_sticky": 60.8,
+   "gate_curve": [
+    {
+     "tau": 0.55,
+     "saved": 152.2,
+     "wrong": 20.8,
+     "precision": 0.647,
+     "shown": 59.0
+    },
+    {
+     "tau": 0.6,
+     "saved": 144.8,
+     "wrong": 16.3,
+     "precision": 0.694,
+     "shown": 53.3
+    },
+    {
+     "tau": 0.65,
+     "saved": 137.2,
+     "wrong": 11.3,
+     "precision": 0.76,
+     "shown": 47.2
+    },
+    {
+     "tau": 0.7,
+     "saved": 129.8,
+     "wrong": 9.5,
+     "precision": 0.782,
+     "shown": 43.5
+    },
+    {
+     "tau": 0.75,
+     "saved": 124.2,
+     "wrong": 6.0,
+     "precision": 0.846,
+     "shown": 39.0
+    },
+    {
+     "tau": 0.8,
+     "saved": 115.3,
+     "wrong": 4.5,
+     "precision": 0.874,
+     "shown": 35.8
+    },
+    {
+     "tau": 0.85,
+     "saved": 108.2,
+     "wrong": 3.2,
+     "precision": 0.903,
+     "shown": 32.7
+    }
+   ],
+   "timing": {
+    "model": "LiquidAI/LFM2.5-230M-Base",
+    "load_s": 4.055062788999749,
+    "params": 229693184,
+    "wall_s": 11.296715113000118,
+    "gpu_prefill_s": 1.4123364810943604,
+    "gpu_decode_s": 5.437692266464233,
+    "gpu_beam_s": 3.331083778090775,
+    "gpu_total_s": 10.181112525649368,
+    "python_overhead_s": 1.1156025873507502,
+    "chunks": 63,
+    "chunk_targets": 64,
+    "queries": 2559,
+    "peak_vram_gb": 6.482287616,
+    "total_s": 15.824740985000062,
+    "ok": true
+   }
+  },
+  {
+   "model": "LiquidAI/LFM2.5-350M-Base",
+   "params_m": 354.5,
+   "top1_k0": 0.1954,
+   "top1_k1": 0.4235,
+   "top1_k2": 0.6189,
+   "top1_k3": 0.7622,
+   "top3_k2": 0.7752,
+   "ungated_saved": 178.3,
+   "ungated_wrong": 83.3,
+   "gate65_tau": 0.57,
+   "gate65_saved": 148.3,
+   "gate65_wrong": 19.5,
+   "gate65_precision": 0.659,
+   "gate75_tau": 0.65,
+   "gate75_saved": 141.8,
+   "gate75_wrong": 11.5,
+   "gate75_precision": 0.758,
+   "flicker_ungated": 123.7,
+   "flicker_gated": 58.8,
+   "flicker_gated_sticky": 58.8,
+   "gate_curve": [
+    {
+     "tau": 0.55,
+     "saved": 149.8,
+     "wrong": 21.0,
+     "precision": 0.644,
+     "shown": 59.0
+    },
+    {
+     "tau": 0.6,
+     "saved": 145.3,
+     "wrong": 15.3,
+     "precision": 0.707,
+     "shown": 52.3
+    },
+    {
+     "tau": 0.65,
+     "saved": 141.8,
+     "wrong": 11.5,
+     "precision": 0.758,
+     "shown": 47.5
+    },
+    {
+     "tau": 0.7,
+     "saved": 135.7,
+     "wrong": 9.7,
+     "precision": 0.782,
+     "shown": 44.3
+    },
+    {
+     "tau": 0.75,
+     "saved": 131.3,
+     "wrong": 7.3,
+     "precision": 0.82,
+     "shown": 40.7
+    },
+    {
+     "tau": 0.8,
+     "saved": 122.0,
+     "wrong": 4.8,
+     "precision": 0.867,
+     "shown": 36.3
+    },
+    {
+     "tau": 0.85,
+     "saved": 111.2,
+     "wrong": 3.7,
+     "precision": 0.887,
+     "shown": 32.5
+    }
+   ],
+   "timing": {
+    "model": "LiquidAI/LFM2.5-350M-Base",
+    "load_s": 2.948077459999695,
+    "params": 354483968,
+    "wall_s": 12.342839876000198,
+    "gpu_prefill_s": 1.647551326751709,
+    "gpu_decode_s": 6.2132747344970705,
+    "gpu_beam_s": 3.362032062266022,
+    "gpu_total_s": 11.2228581235148,
+    "python_overhead_s": 1.1199817524853977,
+    "chunks": 63,
+    "chunk_targets": 64,
+    "queries": 2559,
+    "peak_vram_gb": 6.768651776,
+    "total_s": 15.756674568000108,
+    "ok": true
+   }
+  },
+  {
+   "model": "ibm-granite/granite-4.0-350m-base",
+   "params_m": 352.4,
+   "top1_k0": 0.0782,
+   "top1_k1": 0.1629,
+   "top1_k2": 0.2508,
+   "top1_k3": 0.3322,
+   "top3_k2": 0.329,
+   "ungated_saved": 80.5,
+   "ungated_wrong": 179.5,
+   "gate65_tau": null,
+   "gate65_saved": 33.0,
+   "gate65_wrong": 149.5,
+   "gate65_precision": 0.071,
+   "gate75_tau": null,
+   "gate75_saved": 33.0,
+   "gate75_wrong": 149.5,
+   "gate75_precision": 0.071,
+   "flicker_ungated": 50.5,
+   "flicker_gated": null,
+   "flicker_gated_sticky": null,
+   "gate_curve": [
+    {
+     "tau": 0.55,
+     "saved": 73.2,
+     "wrong": 157.3,
+     "precision": 0.119,
+     "shown": 178.7
+    },
+    {
+     "tau": 0.6,
+     "saved": 71.0,
+     "wrong": 155.2,
+     "precision": 0.12,
+     "shown": 176.3
+    },
+    {
+     "tau": 0.65,
+     "saved": 68.0,
+     "wrong": 153.7,
+     "precision": 0.117,
+     "shown": 174.0
+    },
+    {
+     "tau": 0.7,
+     "saved": 63.8,
+     "wrong": 152.7,
+     "precision": 0.112,
+     "shown": 172.0
+    },
+    {
+     "tau": 0.75,
+     "saved": 60.7,
+     "wrong": 151.3,
+     "precision": 0.11,
+     "shown": 170.0
+    },
+    {
+     "tau": 0.8,
+     "saved": 56.8,
+     "wrong": 150.7,
+     "precision": 0.107,
+     "shown": 168.7
+    },
+    {
+     "tau": 0.85,
+     "saved": 53.8,
+     "wrong": 150.3,
+     "precision": 0.104,
+     "shown": 167.8
+    }
+   ],
+   "timing": {
+    "model": "ibm-granite/granite-4.0-350m-base",
+    "load_s": 4.788257957000042,
+    "params": 352379904,
+    "wall_s": 11.921062824999808,
+    "gpu_prefill_s": 0.839143383026123,
+    "gpu_decode_s": 5.607591892242431,
+    "gpu_beam_s": 4.376169633997605,
+    "gpu_total_s": 10.822904909266159,
+    "python_overhead_s": 1.0981579157336494,
+    "chunks": 15,
+    "chunk_targets": 41,
+    "queries": 2559,
+    "peak_vram_gb": 8.240147968,
+    "total_s": 17.20147999999972,
+    "ok": true
+   }
+  }
+ ]
+}

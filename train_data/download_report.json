@@ -1,0 +1,44 @@
+{
+ "wildchat": {
+  "repo": "allenai/WildChat-4.8M",
+  "files": 261,
+  "bytes": 15282332090,
+  "gb": 15.28,
+  "seconds": 340.7
+ },
+ "samsum": {
+  "repo": "knkarthick/samsum",
+  "files": 15,
+  "bytes": 10286980,
+  "gb": 0.01,
+  "seconds": 0.7
+ },
+ "dailydialog": {
+  "repo": "roskoN/dailydialog",
+  "files": 18,
+  "bytes": 2301382,
+  "gb": 0.0,
+  "seconds": 1.0
+ },
+ "oasst2": {
+  "repo": "OpenAssistant/oasst2",
+  "files": 9,
+  "bytes": 66677417,
+  "gb": 0.07,
+  "seconds": 2.2
+ },
+ "aeslc": {
+  "repo": "Yale-LILY/aeslc",
+  "files": 12,
+  "bytes": 7949768,
+  "gb": 0.01,
+  "seconds": 1.3
+ },
+ "stackoverflow": {
+  "repo": "pacovaldez/stackoverflow-questions",
+  "files": 135,
+  "bytes": 2382441424,
+  "gb": 2.38,
+  "seconds": 27.8
+ }
+}

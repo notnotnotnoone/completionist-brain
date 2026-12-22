@@ -1,0 +1,26 @@
+# Model weights and large binary artifacts (hosted on Hugging Face)
+*.safetensors
+*.gguf
+*.bin
+*.pt
+*.pth
+*.onnx
+*.tgz
+*.tar.gz
+*.zip
+*.part
+models/
+results/finetuned/models/
+train_data/tokens/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

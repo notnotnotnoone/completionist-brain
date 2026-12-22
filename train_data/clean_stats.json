@@ -1,0 +1,73 @@
+[
+ {
+  "bucket": "wildchat",
+  "docs_train": 459024,
+  "docs_val": 9356,
+  "chars_train": 356095350,
+  "chars_val": 7194967,
+  "drop_short": 26850,
+  "drop_leak": 119,
+  "seen": 495349,
+  "seconds": 136.8
+ },
+ {
+  "bucket": "casual",
+  "docs_train": 28895,
+  "docs_val": 589,
+  "chars_train": 12923696,
+  "chars_val": 270159,
+  "drop_short": 1,
+  "drop_leak": 1,
+  "seen": 29486,
+  "_paths": [
+   "/content/data_processed/clean/casual_train.jsonl.gz",
+   "/content/data_processed/clean/casual_val.jsonl.gz"
+  ],
+  "seconds": 6.1
+ },
+ {
+  "bucket": "oasst",
+  "docs_train": 20814,
+  "docs_val": 430,
+  "chars_train": 2832056,
+  "chars_val": 59659,
+  "drop_short": 800,
+  "drop_leak": 9,
+  "seen": 22053,
+  "_paths": [
+   "/content/data_processed/clean/oasst_train.jsonl.gz",
+   "/content/data_processed/clean/oasst_val.jsonl.gz"
+  ],
+  "seconds": 3.9
+ },
+ {
+  "bucket": "email",
+  "docs_train": 15662,
+  "docs_val": 315,
+  "chars_train": 10803268,
+  "chars_val": 226935,
+  "drop_short": 3,
+  "drop_leak": 416,
+  "seen": 16396,
+  "_paths": [
+   "/content/data_processed/clean/email_train.jsonl.gz",
+   "/content/data_processed/clean/email_val.jsonl.gz"
+  ],
+  "seconds": 5.5
+ },
+ {
+  "bucket": "tech",
+  "docs_train": 810382,
+  "docs_val": 16540,
+  "chars_train": 466219735,
+  "chars_val": 9585088,
+  "drop_short": 328,
+  "drop_leak": 87,
+  "seen": 827337,
+  "_paths": [
+   "/content/data_processed/clean/tech_train.jsonl.gz",
+   "/content/data_processed/clean/tech_val.jsonl.gz"
+  ],
+  "seconds": 293.0
+ }
+]
